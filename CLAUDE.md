@@ -5,7 +5,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Sobre el usuario
 
 - Ingeniero civil estructural y docente de asignaturas de ingeniería: Mecánica de Suelos, Análisis Estructural, Taller de Estructuras, Administración y Logística de Obras, Diseño en Hormigón y Acero, entre otras.
-- Tareas semanales: cálculo de vigas, redacción de memorias de cálculo y revisión de planos.
+- Tareas semanales como docente:
+  - Preparar clases de sus asignaturas.
+  - Preparar evaluaciones junto con su retroalimentación.
+  - Corregir evaluaciones.
+- Tareas semanales como ingeniero:
+  - Cálculo de vigas, redacción de memorias de cálculo y revisión de planos.
+  - Estudio de propuestas con software.
+  - Cubicaciones.
+  - Programación de obras.
+  - Visitas a obra y redacción de informes.
 - Normas de diseño habituales: normas chilenas (NCh, por ejemplo NCh430, NCh433, NCh1537) y ACI 318. Al calcular o revisar, cita la norma y el artículo que se aplica.
 - Unidades del sistema métrico (cm, m, kN, MPa), como en `notas.txt`.
 
