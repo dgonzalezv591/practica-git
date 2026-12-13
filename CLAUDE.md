@@ -2,15 +2,24 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## What this repository is
+## Sobre el usuario
 
-A Git practice repository ("Proyecto de práctica Git"). It contains no source code, build system, dependencies or tests, so there are no build, lint or test commands. Its purpose is to practice Git workflows: commits, branches, merges and pushes.
+- Ingeniero civil estructural y docente de asignaturas de ingeniería: Mecánica de Suelos, Análisis Estructural, Taller de Estructuras, Administración y Logística de Obras, Diseño en Hormigón y Acero, entre otras.
+- Tareas semanales: cálculo de vigas, redacción de memorias de cálculo y revisión de planos.
+- Normas de diseño habituales: normas chilenas (NCh, por ejemplo NCh430, NCh433, NCh1537) y ACI 318. Al calcular o revisar, cita la norma y el artículo que se aplica.
+- Unidades del sistema métrico (cm, m, kN, MPa), como en `notas.txt`.
 
-## Contents
+## Qué es este repositorio
 
-- `notas.txt` — plain-text notes listing reinforced-concrete beam cross-sections, one per line, in the format `Viga <id>: <ancho> x <alto> cm` (for example `Viga V2: 30 x 60 cm`).
+Comenzó como repositorio de práctica de Git ("Proyecto de práctica Git"). El objetivo a futuro es usarlo para automatizar tareas repetitivas del trabajo estructural: scripts o planillas para cálculo de vigas, generación de memorias de cálculo y apoyo a la revisión de planos.
 
-## Conventions
+Por ahora no tiene código, sistema de compilación, dependencias ni pruebas, así que no hay comandos de build, lint o test. Cuando se agreguen scripts, documenta aquí cómo ejecutarlos.
 
-- Content and commit messages are in Spanish, with short imperative messages (for example `Agregar viga V2`). Follow the same style.
-- `notas.txt` has no trailing newline. Keep the existing line format when adding beams.
+## Contenido
+
+- `notas.txt`: notas en texto plano con las secciones de vigas de hormigón armado, una por línea, con el formato `Viga <id>: <ancho> x <alto> cm` (por ejemplo `Viga V2: 30 x 60 cm`). Es la fuente de datos natural para los primeros scripts de cálculo de vigas.
+
+## Convenciones
+
+- El contenido y los mensajes de commit van en español, cortos y en imperativo (por ejemplo `Agregar viga V2`).
+- `notas.txt` no tiene salto de línea final. Mantén el formato de línea existente al agregar vigas.
